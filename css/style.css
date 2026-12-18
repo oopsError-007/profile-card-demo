@@ -1,1 +1,191 @@
-a
+html{
+  height: 100%;
+}
+
+body{
+  width: 90%;
+  max-width: 600px;
+  min-height: 100%;
+  color: #000;
+  background: #F7F7F7;
+  padding: 1rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+ /* width: 200px;*/
+}
+
+article{
+  width: 100%;
+  max-width: 370px;
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 10px 10px 10px #CDCDCD;
+}
+
+header{
+  margin: 0.5rem 0;
+}
+
+header img{
+  display: inline-block;
+  width: 120px;
+  height: 120px;
+  border: 2px solid #FFFFFF;
+  outline: 3px solid #2A68C5;
+  border-radius: 50%;
+}
+
+.bio-text{
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+}
+
+.bio-text p{
+  color: #606060;
+}
+
+.media-buttons{
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  flex: 1;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+}
+
+.media-link{
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.media-link:hover{
+  outline: 2px solid #B3D0FF;
+  cursor: pointer;
+}
+
+.gitHub{
+  color: #FFFFFF;
+  background: #000000;
+}
+
+.gitHub:active{
+  background: #626266;
+}
+
+.linkedIn{
+  color: #FFFFFF;
+  background: #3169CF;
+}
+
+.linkedIn:active{
+  background: #0D4881;
+}
+
+.youTube{
+  color: #FFFFFF;
+  background: #F01515;
+}
+
+.youTube:active{
+  background: #C10000;
+}
+
+.email{
+  color: #FFFFFF;
+  background: #D84C33;
+}
+
+.email:active{
+  background: #B54A36;
+}
+
+.contact-btn{
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: row;
+  gap: 0.2rem;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  margin: 0.5rem 0;
+  flex-wrap: wrap;
+}
+
+.contact-btn button{
+  color: #FFFFFF;
+  background: #2A68C5;
+  border: none;
+  border-radius: 20px;
+  padding: 0.5rem 0.8rem;
+  max-width: 100px;
+  width: 100%;
+  margin: 0.25rem;
+  box-shadow: 5px 5px 5px #C3C5C7;
+  transition: 0.3s;
+}
+
+.contact-btn button:active{
+  box-shadow: none;
+}
+
+.contact-btn button:hover, .contact-btn button:focus-visible{
+  background: #1F4F99;
+}
+
+footer{
+  display: flex;
+  flex-direction: row;
+  gap: 0.2rem;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0.5rem 0;
+}
+
+footer button{
+  display: flex;
+  flex-direction: row;
+  gap: 0.3rem;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  color: #606060;
+  background: none;
+  border: none;
+  padding: 0.5rem;
+}
+
+footer button:active{
+  background: #F2F2F2;
+  border-radius: 20px;
+}
+
+footer button:hover{
+  color: #2A68C5;
+}
+
+footer button i{
+  font-size: 1.2rem;
+}
